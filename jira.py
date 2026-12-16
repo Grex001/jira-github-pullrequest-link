@@ -11,7 +11,7 @@ load_dotenv()
 
 
 
-ticket_key = 'KAN-1'
+ticket_key = 'KAN-2'
 url = os.getenv("JIRA_BASE_URL")
 git_token = os.getenv("GITHUB_TOKEN")
 jira_acess_key = os.getenv("JIRA_ACCESS_KEY")
